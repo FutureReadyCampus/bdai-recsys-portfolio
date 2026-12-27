@@ -55,7 +55,7 @@ python static_site/check.py --dir /tmp/bdai-portfolio --preview /tmp/bdai-portfo
 1~6주 화면에는 정본 강의계획서의 주차별 활동과 산출물을 가능한 범위에서 연결했다. 첫 화면의 결정 카드는 기준 성능, 위험 감점의 효과, 선택한 설정의 결과를 두 열로 보여 준다. 화면의 「맞힌 비율」은 Recall@10이다.
 무작위 추천과 이번 평가에서 가능한 최대 비율을 비롯한 요약값은 `build_data.py`의 `facts()`가 만든다.
 디자인은 `../mockup/first_screen_v3.py`를 따른다.
-화면의 2주 SQL은 [`rfm.sql`](rfm.sql)에, 평가 기준과 한계는 [`VALIDATION.md`](VALIDATION.md)에 기록했다.
+2주 RFM 고객군 검증에 사용한 SQL은 [`rfm.sql`](rfm.sql)에, 평가 기준과 한계는 [`VALIDATION.md`](VALIDATION.md)에 기록했다.
 
 ## 고객 A 예시를 읽는 법
 
